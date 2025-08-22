@@ -1,0 +1,15 @@
+[package]
+name = "Secure-Medical-Record-Storage"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xb15e3975a065ea25ae77a887cd10fb31d9b2219a56ea0657a3f8ca2f054d91ab"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
